@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cinzel, Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 
 const cinzel = Cinzel({
@@ -53,6 +54,7 @@ export default function RootLayout({
     <html lang="es" className={`${cinzel.variable} ${inter.variable} scroll-smooth`}>
       <body className="bg-astral-bgPrimary text-astral-textLight antialiased selection:bg-astral-gold/30 selection:text-astral-goldLight">
         {children}
+        <Analytics />
       </body>
     </html>
   );
